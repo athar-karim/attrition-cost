@@ -36,7 +36,7 @@ Turnover is often reported as a single rate, and its cost as a rule-of-thumb mul
 | **Raise Simulator** | Raises by matrix rule or picked per cell, and the share of pay-motivated leavers kept, against the cost of the raise. |
 | **Resigned and Serving Notice** | People currently serving notice and the cost already on its way. |
 
-**Screens in the demo:** Turnover · Who Leaves · Why They Leave · Time to Hire and Replacement Level · Pay and Productivity · Cost to Replace · Roll-Up · Raise Simulator · About This Demo
+**Screens in the Demo:** Turnover · Who Leaves · Why They Leave · Time to Hire and Replacement Level · Pay and Productivity · Cost to Replace · Roll-Up · Raise Simulator · About This Demo
 
 ## How It Works
 
@@ -97,4 +97,4 @@ There is no install or build step. All data is embedded in `index.html`, so open
 | [key-person-capacity](https://github.com/athar-karim/key-person-capacity) | Key-Person Capacity Check | [Open](https://athar-karim.github.io/key-person-capacity/) |
 | [athar-karim.github.io](https://github.com/athar-karim/athar-karim.github.io) | Source for the Portfolio Site and All Live Browser Demos | [Open](https://athar-karim.github.io/) |
 
-**Full portfolio:** [athar-karim.github.io](https://athar-karim.github.io/) (26 systems) · [CV (PDF)](https://athar-karim.github.io/Athar-Karim-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/athar-karim/) · [GitHub Profile](https://github.com/athar-karim)
+**Full Portfolio:** [athar-karim.github.io](https://athar-karim.github.io/) (26 systems) · [CV (PDF)](https://athar-karim.github.io/Athar-Karim-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/athar-karim/) · [GitHub Profile](https://github.com/athar-karim)
