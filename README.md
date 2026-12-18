@@ -38,6 +38,17 @@ Turnover is often reported as a single rate, and its cost as a rule-of-thumb mul
 
 **Screens in the Demo:** Turnover · Who Leaves · Why They Leave · Time to Hire and Replacement Level · Pay and Productivity · Cost to Replace · Roll-Up · Raise Simulator · About This Demo
 
+## KPIs Covered
+
+| KPI | What It Measures |
+| --- | --- |
+| **Monthly Turnover Rate** | Monthly turnover rate, with joiners and leavers per month and a year-by-year view; the demo offers a choice between turnover measures. |
+| **Months to Hire** | Time to fill a replacement by department and replacement level, with the clock starting at requisition or at the leaver's last day. |
+| **Cost to Replace One Leaver** | Replacement cost under two costing methods (one monthly cost or stage-timed) and low, mid and high ramp scenarios. |
+| **Total Replacement Cost** | Replacement cost rolled up by department or team, costed per unit or per leaver. |
+| **Retention Bonus Lock-In Left at Exit** | How much of a retention bonus lock-in term was left when a leaver exited. |
+| **Share of Pay-Motivated Leavers Kept** | In the raise simulator, the share of pay-motivated leavers a raise would keep, set against the cost of the raise. |
+
 ## How It Works
 
 ```text
